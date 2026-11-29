@@ -24,9 +24,9 @@ From dissertation [^7]
 cortex mass - 1835.9 gram,
 cortical neurons - 11.85 billion,
 cortical other cells (glial + endothelial cells) - 339.29 billion,
-for comparison Humans have close to 60 billion other cells in 1200 gram cortex, Minke whales have close to 130 billion other cells in 2000 gram cortex and African elephants have close to 150 billion other cells in 2800 gram cerebral cortex.
+for comparison Humans have close to 60 billion other cells in 1200 gram cortex, Minke whales have close to 130 billion other cells in 2000 gram cortex and African elephants have close to 150 billion other cells in 2800 gram cerebral cortex [^8] [^7] [^17].
 
-From these numbers we can obtain 184.8 million other cells in a gram of cortex other cells density.
+From these numbers we can obtain 184.8 million other cells in a gram of cortex other cells density for Pilot whale.
 Note, that in dissertation the number for density is nearly twice lower, but since neuron density is also twice lower than what we get by dividing the count by mass and both 11.85 billion count and 1800 gram mass are present elsewhere, including in the abstract, it much more likely that density and not other values are incorrect.
 If we look at the mammalian datasets [^8] [^9] [^10], the highest other cell density has Smoky shrew 111.754 million/gram, and the variation in other cell density is much lower than that of neurons, with most species falling between 40 - 80 million/gram range, assuming even 120 million/gram other cell density in Short-finned pilot whale cortex will still mean 220 billion other cells and 130 billion neurons in the cerebral cortex, so Pilot whale are very large outliers either in neuron count, other cells count or in both.
 
@@ -277,3 +277,4 @@ https://doi.org/10.1016/j.brainresbull.2005.02.001.
 [^14]: [More bird neuron counts from dissertation](http://hdl.handle.net/20.500.11956/151559)
 [^15]: [Herculano-Houzel S, da Cunha FB, Reed JL, Kaswera-Kyamakya C, Gillissen E, Manger PR (December 2020). "Microchiropterans have a diminutive cerebral cortex, not an enlarged cerebellum, compared to megachiropterans and other mammals". The Journal of Comparative Neurology. 528 (17): 2978–2993. doi:10.1002/cne.24985. PMID 32656795. S2CID 220499352.](https://onlinelibrary.wiley.com/doi/10.1002/cne.24985)
 [^16]: [Canid neuron count dissertation](https://dspace.cuni.cz/handle/20.500.11956/116599)
+[^17]: [Herculano-Houzel S, Avelino-de-Souza K, Neves K, Porfírio J, Messeder D, Mattos Feijó L, Maldonado J, Manger PR. The elephant brain in numbers. Front Neuroanat. 2014 Jun 12;8:46. doi: 10.3389/fnana.2014.00046. PMID: 24971054; PMCID: PMC4053853.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4053853/)
