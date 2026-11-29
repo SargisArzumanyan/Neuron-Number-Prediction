@@ -23,7 +23,8 @@ Let's look at numbers.
 From dissertation [^7]
 cortex mass - 1835.9 gram,
 cortical neurons - 11.85 billion,
-cortical other cells (glial + endothelial cells) - 339.29 billion.
+cortical other cells (glial + endothelial cells) - 339.29 billion,
+for comparison Humans have close to 60 billion other cells in 1200 gram cortex, Minke whales have close to 130 billion other cells in 2000 gram cortex and African elephants have close to 150 billion other cells in 2800 gram cerebral cortex.
 
 From these numbers we can obtain 184.8 million other cells in a gram of cortex other cells density.
 Note, that in dissertation the number for density is nearly twice lower, but since neuron density is also twice lower than what we get by dividing the count by mass and both 11.85 billion count and 1800 gram mass are present elsewhere, including in the abstract, it much more likely that density and not other values are incorrect.
