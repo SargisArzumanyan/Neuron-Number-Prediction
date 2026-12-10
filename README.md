@@ -211,6 +211,19 @@ We see that Primate's slope is steeper than that of other orders, meaning larger
 
 We see that the same is true for cerebellum, but in this case, the order Eulipotyphla has even a steeper slope. 
 
+### Observations
+
+Interestingly African elephant's cerebellar neuron count is best predicted from Passeriformes (which includes songbirds, particularly crows and ravens) bird scaling rule.
+
+<img width="915" height="551" alt="AdobeExpressPhotos_8dbc352d70b346e091ef78a3b26765d0_CopyEdited" src="https://github.com/user-attachments/assets/3c8b9573-51b6-451b-b664-ddac8715cf1e" />
+
+Another observation is that Brown bear's (Carnivora) forebrain neuron count, which appears as an outlier when compared against other mammals in [^9], is best predicted from Didelphimorphia (Opossums) scaling rules.
+
+<img width="903" height="533" alt="AdobeExpressPhotos_6ae033e0fe884468b645252b3d7637f2_CopyEdited" src="https://github.com/user-attachments/assets/ba40d44e-eb9c-4f1d-99af-5de29ade7e9e" />
+
+It's an interesting question if these observations are just a coincidence or there are computational similarities between elephant and songbird cerebellums and/or between bear and opossum forebrains, in both cases animals are phylogenetically and ecologically far from each other.   
+
+
 # Abbreviations 
 
 Forebrain m - forebrain mass (cerebral cortex in mammals, pallium in birds),
