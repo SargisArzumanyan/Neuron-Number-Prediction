@@ -30,6 +30,12 @@ From these numbers we can obtain 184.8 million other cells in a gram of cortex o
 Note, that in dissertation the number for density is nearly twice lower, but since neuron density is also twice lower than what we get by dividing the count by mass and both 11.85 billion count and 1800 gram mass are present elsewhere, including in the abstract, it much more likely that density and not other values are incorrect.
 If we look at the mammalian datasets [^8] [^9] [^10], the highest other cell density has Smoky shrew 111.754 million/gram, and the variation in other cell density is much lower than that of neurons, with most species falling between 40 - 80 million/gram range, assuming even 120 million/gram other cell density in Short-finned pilot whale cortex will still mean 220 billion other cells and 130 billion neurons in the cerebral cortex, so Pilot whale are very large outliers either in neuron count, other cells count or in both.
 
+Let check our intuition, below mammal and bird forebrain other cell counts are fitted by power function, where forebrain mass is the independent variable, I fitted the data twice, with Pilot whale included / not included 
+to see if that changes anything, as we can see both cases are almost identical, with Short-finned pilot whale falling well outside 95% prediction interval.
+
+<img width="1579" height="691" alt="image" src="https://github.com/user-attachments/assets/f86335a9-94f9-49fb-b9dd-eca6d9e24f79" />
+
+
 # Results
 
 # Mammals
@@ -230,10 +236,13 @@ Forebrain m - forebrain mass (cerebral cortex in mammals, pallium in birds),
 Cerebellum m - cerebellum mass,
 rest m - rest of brain mass,
 Whole brain m - brain mass,
+Whole brain n - number of neurons in entire brain,
 Forebrain n - number of neurons in forebrain,
 Cerebellum n - number of neurons in cerebellum,
+Whole brain o - number of other cells in entire brain,
+Forebrain o - number of other cells in forebrain,
+Cerebellum o - number of other cells in cerebellum,
 rest n - number of neurons in rest of the brain,
-Whole brain n - number of neurons in entire brain,
 Body m - body mass,
 Forebrain m r% - relative mass of forebrain (to whole brain),
 Cerebellum m r% - relative mass of cerebellum,
