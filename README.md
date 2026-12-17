@@ -80,14 +80,14 @@ Note that cetaceans belong to the order Artiodactyla, which is also sometimes ca
 
 ### Correlation coefficients between different features
 
-1. Correlation between brain metrics
+1. Correlations between brain metrics
 <img width="1724" height="816" alt="image" src="https://github.com/user-attachments/assets/905383a5-d8e1-43e6-91c2-b2e90c6c8d97" />
 
 As we can see forebrain neuron count (Forebrain n) has the highest correlation with forebrain mass (Forebrain m), which has the value of 0.71
 and cerebellum neuron count (Cerebellum n) is most correlated with cerebellum mass (Cerebellum m) which has the value of 0.98.
 Interestingly forebrain neuron density (Forebrain n d) and cerebellum neuron density (Cerebellum n d) are highly correlated with each other with value of 0.8, suggesting coordinated evolution of 2 structures. 
 
-2. Correlation between brain metrics and life history traits
+2. Correlations between brain metrics and life history traits
 <img width="1715" height="814" alt="image" src="https://github.com/user-attachments/assets/8243bee8-5486-4b61-a44f-a38cf4d1261f" />
 
 
