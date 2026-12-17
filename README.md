@@ -270,7 +270,7 @@ Most of the neuron count data is collected from articles cited in wikipedia's [l
 numbers for many birds are collected from [^1] article, numbers for other birds and reptiles are from [^13] and more bird neuron counts are from [^4] and [^14].
 
 Numbers for Bats are from [^15], and for many Glires, Primates, Scandentia, Eulipotyphlans, Afrotherians, Artiodactyls are from [^8], Carnivore counts are from [^9] and Canid counts are from [^16], numbers for Marsupials are from [^10], and Harbour porpoise's numbers are from [here](https://patzkelab.org/2019/06/10/30th-annual-meeting-of-cetology-study-group-of-japan-tokyo/).
-Numbers for Short-finned pilot whale and Common minke whale are from [^7].
+Numbers for Short-finned pilot whale and Common minke whale are from [^7], numbers for several mole rats are from [^18].
 
 Life history traits are collected from [AnAge](https://genomics.senescence.info/species/index.html) and taxonomic information is from [animalia.bio](https://animalia.bio/)
 
@@ -311,3 +311,4 @@ https://doi.org/10.1016/j.brainresbull.2005.02.001.
 [^15]: [Herculano-Houzel S, da Cunha FB, Reed JL, Kaswera-Kyamakya C, Gillissen E, Manger PR (December 2020). "Microchiropterans have a diminutive cerebral cortex, not an enlarged cerebellum, compared to megachiropterans and other mammals". The Journal of Comparative Neurology. 528 (17): 2978–2993. doi:10.1002/cne.24985. PMID 32656795. S2CID 220499352.](https://onlinelibrary.wiley.com/doi/10.1002/cne.24985)
 [^16]: [Canid neuron count dissertation](https://dspace.cuni.cz/handle/20.500.11956/116599)
 [^17]: [Herculano-Houzel S, Avelino-de-Souza K, Neves K, Porfírio J, Messeder D, Mattos Feijó L, Maldonado J, Manger PR. The elephant brain in numbers. Front Neuroanat. 2014 Jun 12;8:46. doi: 10.3389/fnana.2014.00046. PMID: 24971054; PMCID: PMC4053853.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4053853/)
+[^18]: [Kverková, K., Bělíková, T., Olkowicz, S. et al. Sociality does not drive the evolution of large brains in eusocial African mole-rats. Sci Rep 8, 9203 (2018). https://doi.org/10.1038/s41598-018-26062-8](https://rdcu.be/V9qwZnCVj2Ca)
