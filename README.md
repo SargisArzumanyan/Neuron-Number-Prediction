@@ -90,6 +90,7 @@ Interestingly forebrain neuron density (Forebrain n d) and cerebellum neuron den
 2. Correlations between brain metrics and life history traits
 <img width="1715" height="814" alt="image" src="https://github.com/user-attachments/assets/8243bee8-5486-4b61-a44f-a38cf4d1261f" />
 
+We see that the correlations between many life history traits and forebrain neuron count are higher than that between forebrain mass and neuron count, but we must remember that there are many missing values in life history traits, while forebrain mass is present for all species, so a more complete dataset is needed to validate the results.
 
 ### The ratios between maximum and minimum values of different features
 
