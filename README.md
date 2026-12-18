@@ -241,6 +241,11 @@ Cerebellum n d - cerebellum neuron density,
 Whole brain n d - Entire brain neuron density.
 All density values are neurons in milligram of structure. 
 
+Longevity is in years, 
+gestation, weaning, male and female maturity, inter-litter interval durations are in days,
+body temperature is in celsius,
+basal metabolic rate is in watts.
+
 # Sources of the data used
 Most of the neuron count data is collected from articles cited in wikipedia's [list of animals by number of neurons page](https://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons),
 numbers for many birds are collected from [^1] article, numbers for other birds and reptiles are from [^13] and more bird neuron counts are from [^4] and [^14].
