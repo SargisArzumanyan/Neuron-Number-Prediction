@@ -49,32 +49,27 @@ Note that cetaceans belong to the order Artiodactyla, which is also sometimes ca
 ### Scatter plots
 
 1. As we can see in Primates (pink) neuron counts grow faster with cortical mass
-<img width="1007" height="679" alt="image" src="https://github.com/user-attachments/assets/b5e2362d-434e-4305-a558-d0a1cb1369c1" />
+<img width="1007" height="679" alt="image" src="https://github.com/user-attachments/assets/6145fa0f-8827-45f5-99a2-9ca4a242ceb1" />
 
-2. The same is true for cerebellum, but the difference is smaller
-<img width="995" height="679" alt="image" src="https://github.com/user-attachments/assets/90f1512a-77b8-4596-87e2-f3a18a71a6f8" />
+
+2. The same is true for cerebellum
+<img width="995" height="679" alt="image" src="https://github.com/user-attachments/assets/5b7dc733-1dff-4426-a73a-54c575aa96c6" />
+
 
 3. In all orders cortical neuron density falls as brains get larger, but Primates have higher neuron densities than others
-<img width="1007" height="679" alt="image" src="https://github.com/user-attachments/assets/d2e6c4b1-a9ee-4526-a79e-c4609b34fdcd" />
+<img width="1007" height="679" alt="image" src="https://github.com/user-attachments/assets/a97fc497-9603-4d8b-9cc4-a7a8e32031b0" />
+
 
 4. The same is true for cerebellum
-<img width="999" height="679" alt="image" src="https://github.com/user-attachments/assets/9a1e5d67-f629-4319-b642-e802f3444468" />
+<img width="999" height="679" alt="image" src="https://github.com/user-attachments/assets/d9ee1f23-4f81-4837-a8cd-182474b1ec5c" />
+
 
 ### Histograms
 
-1. Most forebrain mass values are concentrated between 0.1 - 1 gram and 1 - 100 gram ranges
-<img width="987" height="697" alt="image" src="https://github.com/user-attachments/assets/d8e57efd-164c-4d77-b6f0-1f9d4067c436" />
+1. Distributions of brain measures
+<img width="1791" height="1191" alt="image" src="https://github.com/user-attachments/assets/6c17df41-98e5-4b8b-95e4-08fc162b76a2" />
 
-2. Most forebrain neuron count values are between 10 million - 100 million followed by 100 million - 1 billion ranges
-<img width="987" height="697" alt="image" src="https://github.com/user-attachments/assets/bc3174d3-f73d-4417-aa29-80091c98e7e0" />
-
-3. Most cerebellum mass values are between 0.1 - 1 gram range and between 1 - 10 gram range
-<img width="987" height="697" alt="image" src="https://github.com/user-attachments/assets/28c9dfb8-7668-429d-840a-c66a5152195c" />
-
-4. Most cerebellum neuron counts are between 10 million and billion or bitween 1 billion and 10 billion 
-<img width="987" height="697" alt="image" src="https://github.com/user-attachments/assets/21d482ad-ac00-4d60-be16-fcb002e014ac" />
-
-5. Distributions of life history traits
+2. Distributions of life history traits
 <img width="1790" height="1991" alt="image" src="https://github.com/user-attachments/assets/1993a4ab-77ee-414a-929d-0b2af84ba0bf" />
 
 
@@ -94,7 +89,7 @@ We see that the correlations between many life history traits and forebrain neur
 
 ### The ratios between maximum and minimum values of different features
 
-<img width="462" height="458" alt="AdobeExpressPhotos_c455aa9a177a425b867e8acc79cf8363_CopyEdited" src="https://github.com/user-attachments/assets/d57d1123-7262-482b-b01e-3c25da24d25b" />
+<img width="440" height="440" alt="AdobeExpressPhotos_4e74b61a5d6c4afbb1d4c9f6256270da_CopyEdited" src="https://github.com/user-attachments/assets/a63d2de9-ce22-4ec0-b049-9bc7534da162" />
 
 As we can see the variation in cerebellum mass and cerebellum neuron counts is larger than that for forebrain
 
@@ -112,103 +107,84 @@ The following features are used for this model
 
 For forebrain neuron count 
 
-r2 score and mean squared error values are
+r2 score and root mean squared error values are
 
-<img width="654" height="169" alt="AdobeExpressPhotos_7d9133faffa84b6fbce9858e83ee0c19_CopyEdited" src="https://github.com/user-attachments/assets/48e1ee0a-2a74-4986-9d6b-9513676ac785" />
+<img width="833" height="208" alt="AdobeExpressPhotos_38b9bdfaa22f45e1bba0768bef74cd8c_CopyEdited" src="https://github.com/user-attachments/assets/25b1ffc7-b366-491b-a9bd-0690f7c75913" />
 
 Features ranked by importance
 
-<img width="833" height="560" alt="image" src="https://github.com/user-attachments/assets/a3609f3a-b954-49f4-9276-3fbb44c14c0a" />
+<img width="833" height="560" alt="image" src="https://github.com/user-attachments/assets/458cc4cb-9fd0-49de-8a39-5a3b717309fa" />
 
 For cerebellum neuron count
 
-r2 score and mean squared error
+r2 score and root mean squared error
 
-<img width="728" height="176" alt="AdobeExpressPhotos_6535ef038231489f9bcf95894d3778bc_CopyEdited" src="https://github.com/user-attachments/assets/3debdb99-30d3-49c7-bce0-1af982ad6f2b" />
+<img width="816" height="226" alt="AdobeExpressPhotos_d19ce1fb40d7429eb1ce12e105a4ab40_CopyEdited" src="https://github.com/user-attachments/assets/7d14cf98-92f4-4340-a571-4af376dab723" />
 
 features ranked by importance
 
-<img width="833" height="560" alt="image" src="https://github.com/user-attachments/assets/31171512-4e16-4ba6-b068-046b10662bcc" />
+<img width="833" height="560" alt="image" src="https://github.com/user-attachments/assets/cbdeb90d-8500-4576-a457-8144459febda" />
 
 Let plot predictions against observations
 
-<img width="1591" height="591" alt="image" src="https://github.com/user-attachments/assets/9890e472-5515-44fc-8101-365a1bb0024e" />
+<img width="1591" height="591" alt="image" src="https://github.com/user-attachments/assets/83bfa5a1-e1f1-4298-9f94-fd63e4750036" />
 
-We see that most cerebellar neuron count predictions line relatively well with observed values, and poor r2 and MSE scores are a result of a single outlier.
+We see that most cerebellar neuron count predictions line relatively well with observed values, and poor r2 and RMSE scores are a result of a single outlier.
 
-If we calculate r2 and MSE values for a test set from which African elephant (outlier) is excluded, we get
+If we calculate r2 and RMSE values for a test set from which African elephant (outlier) is excluded, we get
 
-<img width="417" height="53" alt="AdobeExpressPhotos_be23ed4af68242b69f8ba5f6dc126509_CopyEdited" src="https://github.com/user-attachments/assets/cc1d96bd-004a-4840-8a21-27bf9d0aa3ce" />
+<img width="750" height="110" alt="AdobeExpressPhotos_ac4a46d8223b4172afcbf04333051ea7_CopyEdited" src="https://github.com/user-attachments/assets/9b3b9efa-d6b6-451b-91f7-1cb820605126" />
 
 ### Regression with each individual feature
 
 The results for forebrain neuron count
 
-<img width="435" height="441" alt="AdobeExpressPhotos_5b1b5380d69142a5a4e451ab7be12e75_CopyEdited" src="https://github.com/user-attachments/assets/63bc4f2d-6444-4e22-bdfe-633e87a0c5a2" />
+<img width="1789" height="591" alt="image" src="https://github.com/user-attachments/assets/4abf26a1-2f4a-499d-a732-7cf752719c43" />
 
-As we can see Cerebellum mass, whole brain mass and forebrain mass are the most informative features with 0.8992, 0.88, 0.8776 r2 scores respectively.
+As we can see Cerebellum mass, whole brain mass and forebrain mass are the most informative features with 0.8992, 0.88, 0.8777 r2 scores respectively.
 This scores are considerably higher than the ones obtained when combined features were used in previous section, suggesting that the existence of correlation between different features caused multicollinearity and made the results worse.
 
 For cerebellum we see that when outlier is excluded, cerebellum mass is the best predictor, and when outlier is present no feature performs well.
 
-<img width="489" height="706" alt="AdobeExpressPhotos_ca67c5af721446c1ab513a67df01211a_CopyEdited" src="https://github.com/user-attachments/assets/598e6fb8-15ba-47db-8fb9-49ed51e8e30f" />
-
-and the best result specifically
-
-<img width="390" height="77" alt="AdobeExpressPhotos_90e3788fd57a4e87a5daabb5c5433480_CopyEdited" src="https://github.com/user-attachments/assets/753acbf7-7249-4c87-8aac-248674d31a69" />
+<img width="1790" height="1191" alt="image" src="https://github.com/user-attachments/assets/1b593707-6040-447f-bf0a-fcfb307ef835" />
 
 ### Let's pair 1 most intuitively important feature with each of others, including categorical taxonomic features, 'order' and 'family'
 
-For forebrain neuron count, the forebrain mass feature will be paired with the rest.
+For forebrain neuron count, the forebrain mass feature will be paired with the rest, For cerebellum neuron count, the cerebellum mass will be paired in the same way.
 
-<img width="463" height="732" alt="AdobeExpressPhotos_ecd3b667a0a1402cb42c4ae6b8c3711b_CopyEdited" src="https://github.com/user-attachments/assets/10f34125-72c2-4649-ab95-9ea4d4bf0588" />
+<img width="1790" height="1791" alt="image" src="https://github.com/user-attachments/assets/330db53c-da24-4cbe-86a5-33d5664d9476" />
 
-As we can see adding taxonomic information improved the results, with 'Forebrain m' and 'Family' the r2 score is 0.9037.
-
-For cerebellum neuron count, the cerebellum mass will be paired in the same way.
+As we can see adding taxonomic information improved the results, with 'Forebrain m' and 'Family' the r2 score is 0.9484.
 
 When outlier is excluded from the test set, cerebellum mass paired with taxonomic features gives the highest scores.
-
-<img width="431" height="235" alt="AdobeExpressPhotos_52bc693df764428486375a06d8506696_CopyEdited" src="https://github.com/user-attachments/assets/b8c4f3f4-092e-4454-bb1f-71b00dddc4b5" />
-
 Few other combinations also give higher scores than cerebellum mass alone, which had r2 score close to 0.82.
-
-<img width="465" height="218" alt="AdobeExpressPhotos_434e85b16ebc49aebe54b4bcf6de1669_CopyEdited" src="https://github.com/user-attachments/assets/a48c2818-aeec-4915-b3d9-fc61f5c82cd6" />
-
-and
-
-<img width="473" height="126" alt="AdobeExpressPhotos_54813fd129f54d24b74f25b10c1a4ded_CopyEdited" src="https://github.com/user-attachments/assets/fca09161-a33c-46e1-a2bb-c1f548577b1c" />
 
 ### Using structure mass + both taxonomic features
 
-<img width="518" height="117" alt="AdobeExpressPhotos_d0d0ebd97a164f09a51b6947b2d6bfcd_CopyEdited" src="https://github.com/user-attachments/assets/e324aad0-4da5-4273-b24b-6e72a96e5e97" />
+<img width="1590" height="491" alt="image" src="https://github.com/user-attachments/assets/6d78eec4-a67c-4f4b-a3e7-ce2119af0fbb" />
 
-As we can see, the r2 score for forebrain neuron count improved farther up to 0.9438, but there is no improvement for cerebellum when outlier is present.
+As we can see, the r2 score for forebrain neuron count decreased slightly to 0.941, there is no improvement for cerebellum when outlier is present, and when outlier is excluded r2 score improves to 0.931.
 
 Let's plot predicted values against observed ones for this model too.
 
-<img width="1591" height="591" alt="image" src="https://github.com/user-attachments/assets/d5dab0ab-41b3-4cbe-87bf-db6dd13fb5e7" />
+<img width="1591" height="591" alt="image" src="https://github.com/user-attachments/assets/5bf2baa1-f01c-4bb9-a5e9-c63dbcae321e" />
 
 Let's explore the statistics of prediction errors.
 
 For forebrain
 
-<img width="336" height="329" alt="image" src="https://github.com/user-attachments/assets/ac5410e7-3a24-4481-b0ff-acb61b2e611c" />
+<img width="370" height="336" alt="AdobeExpressPhotos_8db4b1f948864a42838ed14663998f66_CopyEdited" src="https://github.com/user-attachments/assets/19738ee7-20d6-4ece-9728-4bafb34fe527" />
 
 For cerebellum
 
-<img width="351" height="367" alt="image" src="https://github.com/user-attachments/assets/df03fe4a-1837-483d-9484-822ebb11fecf" />
+<img width="371" height="319" alt="AdobeExpressPhotos_0fee5f8149c94853981a48e1e3fec2df_CopyEdited" src="https://github.com/user-attachments/assets/3b007b97-45a1-46db-a0cf-9f9e2ff51218" />
 
-We see that 75% of errors for forebrain predictions are below 138 million, and the maximum error is 893 million.
-For cerebellum 75% of errors are below 244 million, but the maximum error is 186 billion when outlier (elephant) is included.
+We see that 75% of errors for forebrain predictions are below 138.9 million, and the maximum error is 893 million.
+For cerebellum 75% of errors are below 240.2 million, but the maximum error is 185.4 billion when outlier (elephant) is included.
 
-If we exclude the outlier from the dataset, we get MSE and r2 scores very close to that of forebrain ones
+If we exclude elephant mean absolute difference, maximum absolute difference, 75th percentiles of errors improve.
 
-<img width="651" height="63" alt="AdobeExpressPhotos_50156f4fa7ad4ab9b1e4645d2ba79826_CopyEdited" src="https://github.com/user-attachments/assets/75a71967-7adf-4a25-8304-d6350a0c7a2c" />
-
-And mean absolute difference, maximum absolute difference, 75th percentiles of errors improve too.
-
-<img width="486" height="373" alt="AdobeExpressPhotos_768b53f9ee1342dcbfd87f863cbf8fb3_CopyEdited" src="https://github.com/user-attachments/assets/3317500c-6854-4e16-a137-347ecf24ff5f" />
+<img width="502" height="365" alt="AdobeExpressPhotos_340146691a5048eba943dab67cfbd870_CopyEdited" src="https://github.com/user-attachments/assets/b8cd535a-e037-4d92-8827-f1590235e22e" />
 
 Because the goal here is to understand scaling rules for each species including exceptions, I will keep Elephant metrics (outlier) in the main test set.
 
