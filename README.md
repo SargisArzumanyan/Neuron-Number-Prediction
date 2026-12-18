@@ -194,13 +194,13 @@ Let's fit our data by power functions, it will make differences in scaling rules
 
 ### Forebrain
 
-<img width="1007" height="697" alt="image" src="https://github.com/user-attachments/assets/b5f40270-d202-483f-8538-2f397db09fb5" />
+<img width="1007" height="697" alt="image" src="https://github.com/user-attachments/assets/20e595a8-10b9-4370-8e96-5e250822009b" />
 
 We see that Primate's slope is steeper than that of other orders, meaning larger brains have significantly more cortical neurons than smaller ones.
 
 ### Cerebellum
 
-<img width="1007" height="697" alt="image" src="https://github.com/user-attachments/assets/9e538baf-9d56-4ca5-b425-d5346dde08ab" />
+<img width="1007" height="697" alt="image" src="https://github.com/user-attachments/assets/aecb8303-1f8b-43bf-9305-3e8512594a8b" />
 
 We see that the same is true for cerebellum, but in this case, the order Eulipotyphla has even a steeper slope. 
 
@@ -208,11 +208,11 @@ We see that the same is true for cerebellum, but in this case, the order Eulipot
 
 Interestingly African elephant's cerebellar neuron count is best predicted from Passeriformes (which includes songbirds, particularly crows and ravens) bird scaling rule.
 
-<img width="915" height="551" alt="AdobeExpressPhotos_8dbc352d70b346e091ef78a3b26765d0_CopyEdited" src="https://github.com/user-attachments/assets/3c8b9573-51b6-451b-b664-ddac8715cf1e" />
+<img width="927" height="622" alt="AdobeExpressPhotos_99c6db4efd494d9cadbff0822fd54dc3_CopyEdited" src="https://github.com/user-attachments/assets/31a87e3a-a424-4604-b721-d2558ad36ee6" />
 
 Another observation is that Brown bear's (Carnivora) forebrain neuron count, which appears as an outlier when compared against other mammals in [^9], is best predicted from Didelphimorphia (Opossums) scaling rule.
 
-<img width="903" height="533" alt="AdobeExpressPhotos_6ae033e0fe884468b645252b3d7637f2_CopyEdited" src="https://github.com/user-attachments/assets/ba40d44e-eb9c-4f1d-99af-5de29ade7e9e" />
+<img width="856" height="633" alt="AdobeExpressPhotos_21899a3bbca049c3b5b4c0534a3b143c_CopyEdited" src="https://github.com/user-attachments/assets/f299ed17-0808-4b79-b81b-faa001831aa4" />
 
 It's an interesting question if these observations are just a coincidence or there are computational similarities between elephant and songbird cerebellums and/or between bear and opossum forebrains, in both cases animals are phylogenetically and ecologically far from each other.   
 
